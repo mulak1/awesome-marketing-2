@@ -80,6 +80,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 # Content Marketing
 
 - [Kevin Indig's 2020 Roundup](https://airtable.com/shrSZRDaZ6VcPZSR7/tblO6IGBOmYbuH9FL?backgroundColor=yellow&viewControls=on) - An Airtable of 225 bookmarks from 2020
+- [WhiteLabelSaaS](https://whitelabelsaas.io) - Curated directory comparing 90+ white-label SaaS platforms for digital agencies, with wholesale pricing and a free reseller margin calculator.
 - [How Morning Brew's referral program built an audience of 1.5 million subscribers](https://medium.com/the-mission/how-morning-brews-referral-program-built-an-audience-of-1-5-million-subscribers-3315482c1aa5)
 - [Content Driven Growth](https://www.lennysnewsletter.com/p/content-driven-growth-strategy) - A great writeup on Content Driven Growth from Lenny's Newsletter, focusing on Hubspot, aHrefs, Intercom, and Slidebean (⭐)
 - [SaaS content marketing: The ultimate (but simple) guide](https://www.marketermilk.com/blog/saas-content-marketing)
